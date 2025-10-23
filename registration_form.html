@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Club Registration Form</title>
+</head>
+<body>
+    <h1>College Club Registration</h1>
+    
+    <form action="#" method="post" enctype="multipart/form-data">
+        <!-- Full Name -->
+        <div>
+            <label for="fullName">Full Name:</label><br>
+            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+        </div>
+        <br>
+
+        <!-- Roll Number -->
+        <div>
+            <label for="rollNumber">Roll Number:</label><br>
+            <input type="text" id="rollNumber" name="rollNumber" placeholder="Enter your roll number" required>
+        </div>
+        <br>
+
+        <!-- Department -->
+        <div>
+            <label for="department">Department:</label><br>
+            <input type="text" id="department" name="department" placeholder="Enter your department" required>
+        </div>
+        <br>
+
+        <!-- Year of Study (dropdown) -->
+        <div>
+            <label for="year">Year of Study:</label><br>
+            <select id="year" name="year" required>
+                <option value="">Select Year</option>
+                <option value="1">First Year</option>
+                <option value="2">Second Year</option>
+                <option value="3">Third Year</option>
+                <option value="4">Fourth Year</option>
+            </select>
+        </div>
+        <br>
+
+        <!-- Gender (radio buttons) -->
+        <div>
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+        </div>
+        <br>
+
+        <!-- Clubs (checkboxes) -->
+        <div>
+            <label>Clubs Interested in Joining:</label><br>
+            <input type="checkbox" id="sports" name="clubs" value="sports">
+            <label for="sports">Sports Club</label><br>
+            <input type="checkbox" id="music" name="clubs" value="music">
+            <label for="music">Music Club</label><br>
+            <input type="checkbox" id="dance" name="clubs" value="dance">
+            <label for="dance">Dance Club</label><br>
+            <input type="checkbox" id="coding" name="clubs" value="coding">
+            <label for="coding">Coding Club</label><br>
+            <input type="checkbox" id="art" name="clubs" value="art">
+            <label for="art">Art Club</label><br>
+            <input type="checkbox" id="debate" name="clubs" value="debate">
+            <label for="debate">Debate Club</label>
+        </div>
+        <br>
+
+        <!-- Email Address -->
+        <div>
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
+        <br>
+
+        <!-- Contact Number -->
+        <div>
+            <label for="contact">Contact Number:</label><br>
+            <input type="tel" id="contact" name="contact" placeholder="Enter your contact number" required>
+        </div>
+        <br>
+
+        <!-- Date of Birth -->
+        <div>
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required>
+        </div>
+        <br>
+
+        <!-- Profile Photo Upload -->
+        <div>
+            <label for="photo">Upload Profile Photo:</label><br>
+            <input type="file" id="photo" name="photo" accept="image/*">
+        </div>
+        <br>
+
+        <!-- Short Description/Reason -->
+        <div>
+            <label for="reason">Reason for Joining:</label><br>
+            <textarea id="reason" name="reason" rows="4" cols="50" placeholder="Tell us why you want to join these clubs" required></textarea>
+        </div>
+        <br>
+
+        <!-- Submit and Reset Buttons -->
+        <div>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+</body>
+</html>
